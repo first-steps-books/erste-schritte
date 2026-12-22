@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate"><link rel="icon" href="data:,">
+<title>Erste Schritte 3 – Group 2: What is it like?</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:400;font-display:swap;src:url(../../fonts/Fredoka-Regular.ttf) format("truetype")}
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(../../fonts/Fredoka-SemiBold.ttf) format("truetype")}
+*{box-sizing:border-box}
+body{margin:0;background:#FFF8EC;color:#3a2a20;font:17px/1.5 Fredoka,system-ui,sans-serif}
+header{background:#A9DDF7;background:linear-gradient(#8FD3F5,#CDEBFB);padding:26px 16px 30px;text-align:center}
+h1{margin:0;font-size:40px;line-height:1.05;font-weight:600;color:#1E88E5}
+header p{margin:8px 0 0;font-size:20px;line-height:1.3;color:#4A3428}
+#all{display:none;margin-top:16px;font:600 20px Fredoka,sans-serif;border:0;border-radius:40px;padding:14px 30px;background:#FFB52E;color:#3a2a20;box-shadow:0 4px 0 #d98e0b;cursor:pointer}
+#all svg{width:22px;height:22px;vertical-align:-4px;margin-right:6px}
+.js #all{display:inline-block}
+main{max-width:1100px;margin:0 auto;padding:18px 12px 36px}
+.c{display:block;position:relative;margin:0 0 14px;background:#fff;border-radius:20px;box-shadow:0 3px 0 rgba(0,0,0,.12);text-decoration:none;color:#3a2a20;min-width:0;overflow:hidden}
+@supports (display:grid){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.c{margin:0}}
+@media (min-width:640px){main{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media (min-width:900px){main{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.i{display:block}
+.i img{width:100%;height:auto;display:block}
+.p{position:absolute;right:8px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#FFD23F;color:#4A3428;padding:8px}
+.p svg{display:block;width:100%;height:100%}
+.t{display:block;padding:10px 11px 14px;min-height:92px;overflow-wrap:break-word;word-wrap:break-word}
+.t b{display:block;font-size:21px;font-weight:600;line-height:1.2;color:#333333;word-spacing:.08em;margin-bottom:4px}
+.t small{display:block;font-size:15px;line-height:1.35;color:#6b5a4e;padding-right:40px}
+.o{letter-spacing:.05em;text-shadow:-1.5px -1.5px 0 #333,1.5px -1.5px 0 #333,-1.5px 1.5px 0 #333,1.5px 1.5px 0 #333,0 -2px 0 #333,0 2px 0 #333,-2px 0 0 #333,2px 0 0 #333}
+.on{box-shadow:0 0 0 5px #FFB52E}
+footer{text-align:center;color:#6b5a4e;font-size:15px;padding:0 16px 30px}
+</style></head><body>
+<header><h1>Erste Schritte 3</h1><p>Group 2: What is it like? – tap a picture to listen!</p><button id="all" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Play all</button></header>
+<main id="m">
+<a class="c" href="audio/01_Der_Apfel_ist_rot.mp3"><span class="i"><img alt="" src="img/01_Der_Apfel_ist_rot.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">Der</span> Apfel ist <span style="color:#E53935">rot</span>.</b><small>The apple is red.</small><small>Say: dair AHP-fel ist ROHT</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/02_Die_Sonne_ist_gelb.mp3"><span class="i"><img alt="" src="img/02_Die_Sonne_ist_gelb.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">Die</span> Sonne ist <span style="color:#FDD835" class=o>gelb</span>.</b><small>The sun is yellow.</small><small>Say: dee ZON-neh ist GELP</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/03_Das_Gras_ist_gruen.mp3"><span class="i"><img alt="" src="img/03_Das_Gras_ist_gruen.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">Das</span> Gras ist <span style="color:#43A047">grün</span>.</b><small>The grass is green.</small><small>Say: dahs GRAHS ist GRÜN</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/04_Der_Himmel_ist_blau.mp3"><span class="i"><img alt="" src="img/04_Der_Himmel_ist_blau.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">Der</span> Himmel ist <span style="color:#1E88E5">blau</span>.</b><small>The sky is blue.</small><small>Say: dair HIM-mel ist BLOW (rhymes with cow)</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/05_Die_Maus_ist_klein.mp3"><span class="i"><img alt="" src="img/05_Die_Maus_ist_klein.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">Die</span> Maus ist <span style="color:#9E9E9E">klein</span>.</b><small>The mouse is small.</small><small>Say: dee MOWSS ist KLINE</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/06_Der_Elefant_ist_gross.mp3"><span class="i"><img alt="" src="img/06_Der_Elefant_ist_gross.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">Der</span> Elefant ist <span style="color:#9E9E9E">groß</span>.</b><small>The elephant is big.</small><small>Say: dair eh-leh-FAHNT ist GROHS</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/07_Das_Eis_ist_kalt.mp3"><span class="i"><img alt="" src="img/07_Das_Eis_ist_kalt.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">Das</span> Eis ist <span style="color:#9E9E9E">kalt</span>.</b><small>The ice cream is cold.</small><small>Say: dahs ICE ist KAHLT</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/08_Die_Suppe_ist_heiss.mp3"><span class="i"><img alt="" src="img/08_Die_Suppe_ist_heiss.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">Die</span> Suppe ist <span style="color:#9E9E9E">heiß</span>.</b><small>The soup is hot.</small><small>Say: dee ZUP-peh ist HYSE</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/09_Der_Hund_ist_braun.mp3"><span class="i"><img alt="" src="img/09_Der_Hund_ist_braun.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">Der</span> Hund ist <span style="color:#795548">braun</span>.</b><small>The dog is brown.</small><small>Say: dair HOONT ist BROWN</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/10_Die_Milch_ist_weiss.mp3"><span class="i"><img alt="" src="img/10_Die_Milch_ist_weiss.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">Die</span> Milch ist <span style="color:#FFFFFF" class=o>weiß</span>.</b><small>The milk is white.</small><small>Say: dee MILKH ist VYSE</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+</main>
+<footer>Listen, say the sentence, then color and write it in your book.</footer>
+<script>
+(function(){
+  document.documentElement.className = 'js';
+  var cs = document.querySelectorAll('.c'), cur = null, run = 0;
+  function play(i, done) {
+    if (cur) { cur.onended = null; cur.pause(); }
+    for (var k = 0; k < cs.length; k++) cs[k].className = 'c';
+    var a = new Audio(cs[i].getAttribute('href')); cur = a; cs[i].className = 'c on';
+    function end() { if (cur !== a) return; cs[i].className = 'c'; if (done) done(); }
+    a.onended = end;
+    var p = a.play(); if (p && p.catch) p.catch(end);
+  }
+  for (var i = 0; i < cs.length; i++) (function (i) {
+    cs[i].addEventListener('click', function (e) { e.preventDefault(); run++; play(i); });
+  })(i);
+  document.getElementById('all').addEventListener('click', function () {
+    var me = ++run, i = 0;
+    (function next() { if (me !== run || i >= cs.length) return; cs[i].scrollIntoView({block: 'nearest'}); play(i++, function () { setTimeout(next, 700); }); })();
+  });
+})();
+</script></body></html>

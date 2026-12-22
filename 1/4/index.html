@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate"><link rel="icon" href="data:,">
+<title>Erste Schritte 1 – Group 4: Clothes &amp; Transport</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:400;font-display:swap;src:url(../../fonts/Fredoka-Regular.ttf) format("truetype")}
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(../../fonts/Fredoka-SemiBold.ttf) format("truetype")}
+*{box-sizing:border-box}
+body{margin:0;background:#FFF8EC;color:#3a2a20;font:17px/1.5 Fredoka,system-ui,sans-serif}
+header{background:#A9DDF7;background:linear-gradient(#8FD3F5,#CDEBFB);padding:26px 16px 30px;text-align:center}
+h1{margin:0;font-size:40px;line-height:1.05;font-weight:600;color:#1E88E5}
+header p{margin:8px 0 0;font-size:20px;line-height:1.3;color:#4A3428}
+#all{display:none;margin-top:16px;font:600 20px Fredoka,sans-serif;border:0;border-radius:40px;padding:14px 30px;background:#FFB52E;color:#3a2a20;box-shadow:0 4px 0 #d98e0b;cursor:pointer}
+#all svg{width:22px;height:22px;vertical-align:-4px;margin-right:6px}
+.js #all{display:inline-block}
+main{max-width:1100px;margin:0 auto;padding:18px 12px 36px}
+.c{display:block;position:relative;margin:0 0 14px;background:#fff;border-radius:20px;box-shadow:0 3px 0 rgba(0,0,0,.12);text-decoration:none;color:#3a2a20;min-width:0;overflow:hidden}
+@supports (display:grid){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.c{margin:0}}
+@media (min-width:640px){main{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media (min-width:900px){main{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.i{display:block}
+.i img{width:100%;height:auto;display:block}
+.p{position:absolute;right:8px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#FFD23F;color:#4A3428;padding:8px}
+.p svg{display:block;width:100%;height:100%}
+.t{display:block;padding:10px 11px 14px;min-height:92px;overflow-wrap:break-word;word-wrap:break-word}
+.t b{display:block;font-size:21px;font-weight:600;line-height:1.2;color:#333333;word-spacing:.08em;margin-bottom:4px}
+.t small{display:block;font-size:15px;line-height:1.35;color:#6b5a4e;padding-right:40px}
+.o{letter-spacing:.05em;text-shadow:-1.5px -1.5px 0 #333,1.5px -1.5px 0 #333,-1.5px 1.5px 0 #333,1.5px 1.5px 0 #333,0 -2px 0 #333,0 2px 0 #333,-2px 0 0 #333,2px 0 0 #333}
+.on{box-shadow:0 0 0 5px #FFB52E}
+footer{text-align:center;color:#6b5a4e;font-size:15px;padding:0 16px 30px}
+</style></head><body>
+<header><h1>Erste Schritte 1</h1><p>Group 4: Clothes &amp; Transport – tap a picture to listen!</p><button id="all" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Play all</button></header>
+<main id="m">
+<a class="c" href="audio/01_der_Hut.mp3"><span class="i"><img alt="" src="img/01_der_Hut.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">der Hut</span></b><small>hat</small><small>Say: dair HOOT</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/02_die_Jacke.mp3"><span class="i"><img alt="" src="img/02_die_Jacke.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">die Jacke</span></b><small>jacket</small><small>Say: dee YAH-keh</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/03_der_Schuh.mp3"><span class="i"><img alt="" src="img/03_der_Schuh.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">der Schuh</span></b><small>shoe</small><small>Say: dair SHOO</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/04_das_Kleid.mp3"><span class="i"><img alt="" src="img/04_das_Kleid.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">das Kleid</span></b><small>dress</small><small>Say: dahs KLITE</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/05_das_Auto.mp3"><span class="i"><img alt="" src="img/05_das_Auto.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">das Auto</span></b><small>car</small><small>Say: dahs OW-toh</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/06_der_Zug.mp3"><span class="i"><img alt="" src="img/06_der_Zug.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">der Zug</span></b><small>train</small><small>Say: dair TSOOK</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/07_das_Fahrrad.mp3"><span class="i"><img alt="" src="img/07_das_Fahrrad.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">das Fahrrad</span></b><small>bike</small><small>Say: dahs FAR-raht</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/08_das_Flugzeug.mp3"><span class="i"><img alt="" src="img/08_das_Flugzeug.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">das Flugzeug</span></b><small>airplane</small><small>Say: dahs FLOOK-tsoyk</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/09_das_Boot.mp3"><span class="i"><img alt="" src="img/09_das_Boot.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">das Boot</span></b><small>boat</small><small>Say: dahs BOHT</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+</main>
+<footer>Listen, say the word, then color and write it in your book.</footer>
+<script>
+(function(){
+  document.documentElement.className = 'js';
+  var cs = document.querySelectorAll('.c'), cur = null, run = 0;
+  function play(i, done) {
+    if (cur) { cur.onended = null; cur.pause(); }
+    for (var k = 0; k < cs.length; k++) cs[k].className = 'c';
+    var a = new Audio(cs[i].getAttribute('href')); cur = a; cs[i].className = 'c on';
+    function end() { if (cur !== a) return; cs[i].className = 'c'; if (done) done(); }
+    a.onended = end;
+    var p = a.play(); if (p && p.catch) p.catch(end);
+  }
+  for (var i = 0; i < cs.length; i++) (function (i) {
+    cs[i].addEventListener('click', function (e) { e.preventDefault(); run++; play(i); });
+  })(i);
+  document.getElementById('all').addEventListener('click', function () {
+    var me = ++run, i = 0;
+    (function next() { if (me !== run || i >= cs.length) return; cs[i].scrollIntoView({block: 'nearest'}); play(i++, function () { setTimeout(next, 700); }); })();
+  });
+})();
+</script></body></html>

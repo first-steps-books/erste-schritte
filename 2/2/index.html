@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate"><link rel="icon" href="data:,">
+<title>Erste Schritte 2 – Group 2: Things Around Me</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:400;font-display:swap;src:url(../../fonts/Fredoka-Regular.ttf) format("truetype")}
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(../../fonts/Fredoka-SemiBold.ttf) format("truetype")}
+*{box-sizing:border-box}
+body{margin:0;background:#FFF8EC;color:#3a2a20;font:17px/1.5 Fredoka,system-ui,sans-serif}
+header{background:#A9DDF7;background:linear-gradient(#8FD3F5,#CDEBFB);padding:26px 16px 30px;text-align:center}
+h1{margin:0;font-size:40px;line-height:1.05;font-weight:600;color:#1E88E5}
+header p{margin:8px 0 0;font-size:20px;line-height:1.3;color:#4A3428}
+#all{display:none;margin-top:16px;font:600 20px Fredoka,sans-serif;border:0;border-radius:40px;padding:14px 30px;background:#FFB52E;color:#3a2a20;box-shadow:0 4px 0 #d98e0b;cursor:pointer}
+#all svg{width:22px;height:22px;vertical-align:-4px;margin-right:6px}
+.js #all{display:inline-block}
+main{max-width:1100px;margin:0 auto;padding:18px 12px 36px}
+.c{display:block;position:relative;margin:0 0 14px;background:#fff;border-radius:20px;box-shadow:0 3px 0 rgba(0,0,0,.12);text-decoration:none;color:#3a2a20;min-width:0;overflow:hidden}
+@supports (display:grid){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.c{margin:0}}
+@media (min-width:640px){main{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media (min-width:900px){main{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.i{display:block}
+.i img{width:100%;height:auto;display:block}
+.p{position:absolute;right:8px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#FFD23F;color:#4A3428;padding:8px}
+.p svg{display:block;width:100%;height:100%}
+.t{display:block;padding:10px 11px 14px;min-height:92px;overflow-wrap:break-word;word-wrap:break-word}
+.t b{display:block;font-size:21px;font-weight:600;line-height:1.2;color:#333333;word-spacing:.08em;margin-bottom:4px}
+.t small{display:block;font-size:15px;line-height:1.35;color:#6b5a4e;padding-right:40px}
+.o{letter-spacing:.05em;text-shadow:-1.5px -1.5px 0 #333,1.5px -1.5px 0 #333,-1.5px 1.5px 0 #333,1.5px 1.5px 0 #333,0 -2px 0 #333,0 2px 0 #333,-2px 0 0 #333,2px 0 0 #333}
+.on{box-shadow:0 0 0 5px #FFB52E}
+footer{text-align:center;color:#6b5a4e;font-size:15px;padding:0 16px 30px}
+</style></head><body>
+<header><h1>Erste Schritte 2</h1><p>Group 2: Things Around Me – tap a picture to listen!</p><button id="all" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Play all</button></header>
+<main id="m">
+<a class="c" href="audio/01_der_Teddybaer_die_Teddybaeren.mp3"><span class="i"><img alt="" src="img/01_der_Teddybaer_die_Teddybaeren.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">der Teddybär</span> –<br><span style="color:#FB8C00">die Teddybären</span></b><small>teddy bear</small><small>Say: dair TED-dee-bair / dee TED-dee-bair-en</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/02_der_Luftballon_die_Luftballons.mp3"><span class="i"><img alt="" src="img/02_der_Luftballon_die_Luftballons.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">der Luftballon</span> –<br><span style="color:#FB8C00">die Luftballons</span></b><small>balloon</small><small>Say: dair LOOFT-bah-lon / dee LOOFT-bah-lons</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/03_die_Uhr_die_Uhren.mp3"><span class="i"><img alt="" src="img/03_die_Uhr_die_Uhren.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">die Uhr</span> –<br><span style="color:#FB8C00">die Uhren</span></b><small>clock</small><small>Say: dee OOR / dee OO-ren</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/04_das_Fenster_die_Fenster.mp3"><span class="i"><img alt="" src="img/04_das_Fenster_die_Fenster.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">das Fenster</span> –<br><span style="color:#FB8C00">die Fenster</span></b><small>window</small><small>Say: dahs FEN-ster / dee FEN-ster</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/05_die_Tasche_die_Taschen.mp3"><span class="i"><img alt="" src="img/05_die_Tasche_die_Taschen.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">die Tasche</span> –<br><span style="color:#FB8C00">die Taschen</span></b><small>bag</small><small>Say: dee TAH-sheh / dee TAH-shen</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/06_die_Tasse_die_Tassen.mp3"><span class="i"><img alt="" src="img/06_die_Tasse_die_Tassen.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">die Tasse</span> –<br><span style="color:#FB8C00">die Tassen</span></b><small>cup</small><small>Say: dee TAHS-seh / dee TAHS-sen</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/07_der_Loeffel_die_Loeffel.mp3"><span class="i"><img alt="" src="img/07_der_Loeffel_die_Loeffel.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">der Löffel</span> –<br><span style="color:#FB8C00">die Löffel</span></b><small>spoon</small><small>Say: dair LUR-fel / dee LUR-fel</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/08_die_Socke_die_Socken.mp3"><span class="i"><img alt="" src="img/08_die_Socke_die_Socken.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#E53935">die Socke</span> –<br><span style="color:#FB8C00">die Socken</span></b><small>sock</small><small>Say: dee ZOK-keh / dee ZOK-ken</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/09_der_Bus_die_Busse.mp3"><span class="i"><img alt="" src="img/09_der_Bus_die_Busse.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#1E88E5">der Bus</span> –<br><span style="color:#FB8C00">die Busse</span></b><small>bus</small><small>Say: dair BOOS / dee BOOS-seh</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/10_das_Glas_die_Glaeser.mp3"><span class="i"><img alt="" src="img/10_das_Glas_die_Glaeser.jpg" width="600" height="750"></span><span class="t"><b lang="de"><span style="color:#43A047">das Glas</span> –<br><span style="color:#FB8C00">die Gläser</span></b><small>glass</small><small>Say: dahs GLAHS / dee GLAY-zer</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+</main>
+<footer>Listen, say the word, then color and write it in your book.</footer>
+<script>
+(function(){
+  document.documentElement.className = 'js';
+  var cs = document.querySelectorAll('.c'), cur = null, run = 0;
+  function play(i, done) {
+    if (cur) { cur.onended = null; cur.pause(); }
+    for (var k = 0; k < cs.length; k++) cs[k].className = 'c';
+    var a = new Audio(cs[i].getAttribute('href')); cur = a; cs[i].className = 'c on';
+    function end() { if (cur !== a) return; cs[i].className = 'c'; if (done) done(); }
+    a.onended = end;
+    var p = a.play(); if (p && p.catch) p.catch(end);
+  }
+  for (var i = 0; i < cs.length; i++) (function (i) {
+    cs[i].addEventListener('click', function (e) { e.preventDefault(); run++; play(i); });
+  })(i);
+  document.getElementById('all').addEventListener('click', function () {
+    var me = ++run, i = 0;
+    (function next() { if (me !== run || i >= cs.length) return; cs[i].scrollIntoView({block: 'nearest'}); play(i++, function () { setTimeout(next, 700); }); })();
+  });
+})();
+</script></body></html>
