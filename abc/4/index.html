@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate"><link rel="icon" href="data:,">
+<title>Erste Schritte ABC – Group 4: Numbers 1 to 10</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:400;font-display:swap;src:url(../../fonts/Fredoka-Regular.ttf) format("truetype")}
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(../../fonts/Fredoka-SemiBold.ttf) format("truetype")}
+*{box-sizing:border-box}
+body{margin:0;background:#FFF8EC;color:#3a2a20;font:17px/1.5 Fredoka,system-ui,sans-serif}
+header{background:#A9DDF7;background:linear-gradient(#8FD3F5,#CDEBFB);padding:26px 16px 30px;text-align:center}
+h1{margin:0;font-size:40px;line-height:1.05;font-weight:600;color:#1E88E5}
+header p{margin:8px 0 0;font-size:20px;line-height:1.3;color:#4A3428}
+#all{display:none;margin-top:16px;font:600 20px Fredoka,sans-serif;border:0;border-radius:40px;padding:14px 30px;background:#FFB52E;color:#3a2a20;box-shadow:0 4px 0 #d98e0b;cursor:pointer}
+#all svg{width:22px;height:22px;vertical-align:-4px;margin-right:6px}
+.js #all{display:inline-block}
+main{max-width:1100px;margin:0 auto;padding:18px 12px 36px}
+.c{display:block;position:relative;margin:0 0 14px;background:#fff;border-radius:20px;box-shadow:0 3px 0 rgba(0,0,0,.12);text-decoration:none;color:#3a2a20;min-width:0;overflow:hidden}
+@supports (display:grid){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.c{margin:0}}
+@media (min-width:640px){main{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media (min-width:900px){main{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.i{display:block}
+.i img{width:100%;height:auto;display:block}
+.p{position:absolute;right:8px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#FFD23F;color:#4A3428;padding:8px}
+.p svg{display:block;width:100%;height:100%}
+.t{display:block;padding:10px 11px 14px;min-height:92px;overflow-wrap:break-word;word-wrap:break-word}
+.t b{display:block;font-size:21px;font-weight:600;line-height:1.2;color:#333333;word-spacing:.08em;margin-bottom:4px}
+.t small{display:block;font-size:15px;line-height:1.35;color:#6b5a4e;padding-right:40px}
+.o{letter-spacing:.05em;text-shadow:-1.5px -1.5px 0 #333,1.5px -1.5px 0 #333,-1.5px 1.5px 0 #333,1.5px 1.5px 0 #333,0 -2px 0 #333,0 2px 0 #333,-2px 0 0 #333,2px 0 0 #333}
+.t .big{font-size:44px;line-height:1.05;margin-bottom:2px}
+.on{box-shadow:0 0 0 5px #FFB52E}
+footer{text-align:center;color:#6b5a4e;font-size:15px;padding:0 16px 30px}
+</style></head><body>
+<header><h1>Erste Schritte ABC</h1><p>Group 4: Numbers 1 to 10 – tap a picture to listen!</p><button id="all" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Play all</button></header>
+<main id="m">
+<a class="c" href="audio/01_eins.mp3"><span class="i"><img alt="" src="img/01_eins.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>1</b><b lang="de"><span style="color:#8E44AD">eins</span></b><small>Say: eyns</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/02_zwei.mp3"><span class="i"><img alt="" src="img/02_zwei.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>2</b><b lang="de"><span style="color:#8E44AD">zwei</span></b><small>Say: tsvy</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/03_drei.mp3"><span class="i"><img alt="" src="img/03_drei.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>3</b><b lang="de"><span style="color:#8E44AD">drei</span></b><small>Say: dry</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/04_vier.mp3"><span class="i"><img alt="" src="img/04_vier.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>4</b><b lang="de"><span style="color:#8E44AD">vier</span></b><small>Say: feer</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/05_fuenf.mp3"><span class="i"><img alt="" src="img/05_fuenf.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>5</b><b lang="de"><span style="color:#8E44AD">fünf</span></b><small>Say: fünf</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/06_sechs.mp3"><span class="i"><img alt="" src="img/06_sechs.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>6</b><b lang="de"><span style="color:#8E44AD">sechs</span></b><small>Say: zeks</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/07_sieben.mp3"><span class="i"><img alt="" src="img/07_sieben.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>7</b><b lang="de"><span style="color:#8E44AD">sieben</span></b><small>Say: ZEE-ben</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/08_acht.mp3"><span class="i"><img alt="" src="img/08_acht.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>8</b><b lang="de"><span style="color:#8E44AD">acht</span></b><small>Say: ahkht</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/09_neun.mp3"><span class="i"><img alt="" src="img/09_neun.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>9</b><b lang="de"><span style="color:#8E44AD">neun</span></b><small>Say: noyn</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+<a class="c" href="audio/10_zehn.mp3"><span class="i"><img alt="" src="img/10_zehn.jpg" width="600" height="750"></span><span class="t"><b class="big" lang="de" style=color:#8E44AD>10</b><b lang="de"><span style="color:#8E44AD">zehn</span></b><small>Say: tsayn</small></span><span class="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></a>
+</main>
+<footer>Listen, say the number, then color and write it in your book.</footer>
+<script>
+(function(){
+  document.documentElement.className = 'js';
+  var cs = document.querySelectorAll('.c'), cur = null, run = 0;
+  function play(i, done) {
+    if (cur) { cur.onended = null; cur.pause(); }
+    for (var k = 0; k < cs.length; k++) cs[k].className = 'c';
+    var a = new Audio(cs[i].getAttribute('href')); cur = a; cs[i].className = 'c on';
+    function end() { if (cur !== a) return; cs[i].className = 'c'; if (done) done(); }
+    a.onended = end;
+    var p = a.play(); if (p && p.catch) p.catch(end);
+  }
+  for (var i = 0; i < cs.length; i++) (function (i) {
+    cs[i].addEventListener('click', function (e) { e.preventDefault(); run++; play(i); });
+  })(i);
+  document.getElementById('all').addEventListener('click', function () {
+    var me = ++run, i = 0;
+    (function next() { if (me !== run || i >= cs.length) return; cs[i].scrollIntoView({block: 'nearest'}); play(i++, function () { setTimeout(next, 700); }); })();
+  });
+})();
+</script></body></html>
